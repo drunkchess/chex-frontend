@@ -1,0 +1,510 @@
+  {
+    "tour": {
+      "id": "sAlzu6YH",
+      "name": "2026 Chess.com Open | Playoffs | Winners",
+      "slug": "2026-chesscom-open--playoffs--winners",
+      "info": {
+        "format": "16-player double elimination knockout",
+        "tc": "10 min",
+        "fideTC": "standard",
+        "location": "Chess.com",
+        "timeZone": "Europe/Lisbon"
+      },
+      "createdAt": 1776764278281,
+      "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/sAlzu6YH",
+      "tier": 4,
+      "dates": [
+        1776957300000,
+        1777222800000
+      ],
+      "startDate": 1776957300000,
+      "endDate": 1777222800000,
+      "image": "https://image.lichess1.org/display?fmt=webp&h=400&op=thumbnail&path=_OgEAl_b7EUA.webp&w=800&sig=786fd1bb9893f1a8f7c3a0c2de866d647c457097"
+    },
+    "rounds": [
+      {
+        "id": "cQtvUxHT",
+        "name": "Round of 16 | Game 1",
+        "slug": "round-of-16--game-1",
+        "createdAt": 1776764441281,
+        "rated": true,
+        "startsAt": 1776957300000,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/round-of-16--game-1/cQtvUxHT"
+      },
+      {
+        "id": "UW782nyr",
+        "name": "Round of 16 | Game 2",
+        "slug": "round-of-16--game-2",
+        "createdAt": 1776764460736,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/round-of-16--game-2/UW782nyr"
+      },
+      {
+        "id": "juweIqHk",
+        "name": "Round of 16 | Game 3",
+        "slug": "round-of-16--game-3",
+        "createdAt": 1776764509171,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/round-of-16--game-3/juweIqHk"
+      },
+      {
+        "id": "ORsuJN5s",
+        "name": "Round of 16 | Game 4",
+        "slug": "round-of-16--game-4",
+        "createdAt": 1776764533295,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/round-of-16--game-4/ORsuJN5s"
+      },
+      {
+        "id": "DDeH4FUK",
+        "name": "Round of 16 | Armageddon",
+        "slug": "round-of-16--armageddon",
+        "createdAt": 1776764559143,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/round-of-16--armageddon/DDeH4FUK"
+      },
+      {
+        "id": "akoXs4En",
+        "name": "Quarterfinals | Game 1",
+        "slug": "quarterfinals--game-1",
+        "createdAt": 1776764762129,
+        "rated": true,
+        "startsAt": 1776963600000,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/quarterfinals--game-1/akoXs4En"
+      },
+      {
+        "id": "D2lXuETd",
+        "name": "Quarterfinals | Game 2",
+        "slug": "quarterfinals--game-2",
+        "createdAt": 1776764784968,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/quarterfinals--game-2/D2lXuETd"
+      },
+      {
+        "id": "zrs0UkdZ",
+        "name": "Quarterfinals | Game 3",
+        "slug": "quarterfinals--game-3",
+        "createdAt": 1776764801044,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/quarterfinals--game-3/zrs0UkdZ"
+      },
+      {
+        "id": "jgYoKn8t",
+        "name": "Quarterfinals | Game 4",
+        "slug": "quarterfinals--game-4",
+        "createdAt": 1776764815039,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/quarterfinals--game-4/jgYoKn8t"
+      },
+      {
+        "id": "e2WJ3XF4",
+        "name": "Quarterfinals | Armageddon",
+        "slug": "quarterfinals--armageddon",
+        "createdAt": 1776764854450,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/quarterfinals--armageddon/e2WJ3XF4"
+      },
+      {
+        "id": "iStSZeMK",
+        "name": "Semifinals | Game 1",
+        "slug": "semifinals--game-1",
+        "createdAt": 1776765085809,
+        "rated": true,
+        "startsAt": 1777043700000,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/semifinals--game-1/iStSZeMK"
+      },
+      {
+        "id": "ubaeQ76W",
+        "name": "Semifinals | Game 2",
+        "slug": "semifinals--game-2",
+        "createdAt": 1776765165477,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/semifinals--game-2/ubaeQ76W"
+      },
+      {
+        "id": "Tevb2fYQ",
+        "name": "Semifinals | Game 3",
+        "slug": "semifinals--game-3",
+        "createdAt": 1776765201582,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/semifinals--game-3/Tevb2fYQ"
+      },
+      {
+        "id": "er7ZvRln",
+        "name": "Semifinals | Game 4",
+        "slug": "semifinals--game-4",
+        "createdAt": 1776765219451,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/semifinals--game-4/er7ZvRln"
+      },
+      {
+        "id": "XqimDf41",
+        "name": "Semifinals | Armageddon",
+        "slug": "semifinals--armageddon",
+        "createdAt": 1776765238350,
+        "rated": true,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/semifinals--armageddon/XqimDf41"
+      },
+      {
+        "id": "wvp0XOWB",
+        "name": "Finals | Game 1",
+        "slug": "final--game-1",
+        "createdAt": 1776766151354,
+        "rated": false,
+        "startsAt": 1777050000000,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/final--game-1/wvp0XOWB"
+      },
+      {
+        "id": "xHYN3tua",
+        "name": "Finals | Game 2",
+        "slug": "final--game-2",
+        "createdAt": 1776766194651,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/final--game-2/xHYN3tua"
+      },
+      {
+        "id": "bOSrnGX2",
+        "name": "Finals | Game 3",
+        "slug": "final--game-3",
+        "createdAt": 1776766243045,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/final--game-3/bOSrnGX2"
+      },
+      {
+        "id": "IDvCBFWr",
+        "name": "Finals | Game 4",
+        "slug": "final--game-4",
+        "createdAt": 1776766252030,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/final--game-4/IDvCBFWr"
+      },
+      {
+        "id": "iw4yyonR",
+        "name": "Finals | Armageddon",
+        "slug": "final--armageddon",
+        "createdAt": 1776766273549,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/final--armageddon/iw4yyonR"
+      },
+      {
+        "id": "lDSthcEF",
+        "name": "Grand Final | Game 1",
+        "slug": "grand-final--game-1",
+        "createdAt": 1776766370326,
+        "rated": false,
+        "startsAt": 1777216500000,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final--game-1/lDSthcEF"
+      },
+      {
+        "id": "5vCT2q9X",
+        "name": "Grand Final | Game 2",
+        "slug": "grand-final--game-2",
+        "createdAt": 1776766404400,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final--game-2/5vCT2q9X"
+      },
+      {
+        "id": "LYIGxVy6",
+        "name": "Grand Final | Game 3",
+        "slug": "grand-final--game-3",
+        "createdAt": 1776766447718,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final--game-3/LYIGxVy6"
+      },
+      {
+        "id": "31G4ArKq",
+        "name": "Grand Final | Game 4",
+        "slug": "grand-final--game-4",
+        "createdAt": 1776766458781,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final--game-4/31G4ArKq"
+      },
+      {
+        "id": "Jp08C1WX",
+        "name": "Grand Final | Armageddon",
+        "slug": "grand-final--armageddon",
+        "createdAt": 1776766485530,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final--armageddon/Jp08C1WX"
+      },
+      {
+        "id": "sbpNo8e6",
+        "name": "Grand Final Reset | Game 1",
+        "slug": "grand-final-reset--game-1",
+        "createdAt": 1776766534139,
+        "rated": false,
+        "startsAt": 1777222800000,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final-reset--game-1/sbpNo8e6"
+      },
+      {
+        "id": "zOS8OtGe",
+        "name": "Grand Final Reset | Game 2",
+        "slug": "grand-final-reset--game-2",
+        "createdAt": 1776766559780,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final-reset--game-2/zOS8OtGe"
+      },
+      {
+        "id": "fuQHoByY",
+        "name": "Grand Final Reset | Armageddon",
+        "slug": "grand-final-reset--armageddon",
+        "createdAt": 1776766581417,
+        "rated": false,
+        "startsAfterPrevious": true,
+        "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/grand-final-reset--armageddon/fuQHoByY"
+      }
+    ],
+    "defaultRoundId": "cQtvUxHT",
+    "group": {
+      "id": "JKikg2lC",
+      "slug": "2026-chesscom-open",
+      "name": "2026 Chess.com Open",
+      "tours": [
+        {
+          "id": "sAlzu6YH",
+          "name": "Playoffs | Winners",
+          "active": true,
+          "live": false
+        },
+        {
+          "id": "qRtoyYR2",
+          "name": "Playoffs | Losers",
+          "active": true,
+          "live": false
+        },
+        {
+          "id": "hbjvoPcf",
+          "name": "Play-In 1",
+          "active": false,
+          "live": false
+        },
+        {
+          "id": "ETP26tDI",
+          "name": "Play-In 2",
+          "active": false,
+          "live": false
+        },
+        {
+          "id": "QA2fLGyh",
+          "name": "Play-In 3",
+          "active": false,
+          "live": false
+        },
+        {
+          "id": "RX5ZytEj",
+          "name": "Play-In 4",
+          "active": false,
+          "live": false
+        }
+      ]
+    },
+    "activeRound": {
+      "id": "cQtvUxHT",
+      "name": "Round of 16 | Game 1",
+      "slug": "round-of-16--game-1",
+      "createdAt": 1776764441281,
+      "isRated": true,
+      "startsAt": 1776957300000,
+      "url": "https://lichess.org/broadcast/2026-chesscom-open--playoffs--winners/round-of-16--game-1/cQtvUxHT"
+    },
+    "tournamentState": "active",
+    "players": [
+      {
+        "name": "Carlsen, Magnus",
+        "title": "GM",
+        "rating": 2840,
+        "fideId": 1503014,
+        "fed": "NOR",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2840
+        }
+      },
+      {
+        "name": "Sargsyan, Shant",
+        "title": "GM",
+        "rating": 2647,
+        "fideId": 13306766,
+        "fed": "ARM",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2647
+        }
+      },
+      {
+        "name": "Keymer, Vincent",
+        "title": "GM",
+        "rating": 2762,
+        "fideId": 12940690,
+        "fed": "GER",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2762
+        }
+      },
+      {
+        "name": "Pranesh M",
+        "title": "GM",
+        "rating": 2632,
+        "fideId": 35028600,
+        "fed": "IND",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2632
+        }
+      },
+      {
+        "name": "Lazavik, Denis",
+        "title": "GM",
+        "rating": 2605,
+        "fideId": 13515110,
+        "fed": "BLR",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2605
+        }
+      },
+      {
+        "name": "Yu, Yangyi",
+        "title": "GM",
+        "rating": 2717,
+        "fideId": 8603820,
+        "fed": "CHN",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2717
+        }
+      },
+      {
+        "name": "Sevian, Samuel",
+        "title": "GM",
+        "rating": 2696,
+        "fideId": 2040506,
+        "fed": "USA",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2696
+        }
+      },
+      {
+        "name": "Abdusattorov, Nodirbek",
+        "title": "GM",
+        "rating": 2780,
+        "fideId": 14204118,
+        "fed": "UZB",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2780
+        }
+      },
+      {
+        "name": "Duda, Jan-Krzysztof",
+        "title": "GM",
+        "rating": 2739,
+        "fideId": 1170546,
+        "fed": "POL",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2739
+        }
+      },
+      {
+        "name": "Nepomniachtchi, Ian",
+        "title": "GM",
+        "rating": 2729,
+        "fideId": 4168119,
+        "fed": "RUS",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2729
+        }
+      },
+      {
+        "name": "Erigaisi Arjun",
+        "title": "GM",
+        "rating": 2751,
+        "fideId": 35009192,
+        "fed": "IND",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2751
+        }
+      },
+      {
+        "name": "Movahed, Sina",
+        "title": "GM",
+        "rating": 2575,
+        "fideId": 42520835,
+        "fed": "IRI",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2575
+        }
+      },
+      {
+        "name": "Vachier-Lagrave, Maxime",
+        "title": "GM",
+        "rating": 2717,
+        "fideId": 623539,
+        "fed": "FRA",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2717
+        }
+      },
+      {
+        "name": "Nihal Sarin",
+        "title": "GM",
+        "rating": 2723,
+        "fideId": 25092340,
+        "fed": "IND",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2723
+        }
+      },
+      {
+        "name": "Sindarov, Javokhir",
+        "title": "GM",
+        "rating": 2745,
+        "fideId": 14205483,
+        "fed": "UZB",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2745
+        }
+      },
+      {
+        "name": "Dubov, Daniil",
+        "title": "GM",
+        "rating": 2654,
+        "fideId": 24126055,
+        "fed": "RUS",
+        "played": 0,
+        "ratingsMap": {
+          "standard": 2654
+        }
+      }
+    ]
+  }
